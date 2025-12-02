@@ -36,7 +36,7 @@ test "part1 test input" {
     const alloc = std.testing.allocator;
     const res = try part1(Data.test_input, alloc);
     log.warn("[Test] Part 1: {d}", .{res});
-    try std.testing.expect(res == answer);
+    try std.testing.expectEqual(answer, res);
 }
 
 test "part2 test input" {
@@ -45,7 +45,7 @@ test "part2 test input" {
     const alloc = std.testing.allocator;
     const res = try part2(Data.test_input, alloc);
     log.warn("[Test] Part 2: {d}", .{res});
-    try std.testing.expect(res == answer);
+    try std.testing.expectEqual(answer, res);
 }
 
 // ------------ Part 1 Solution ------------
